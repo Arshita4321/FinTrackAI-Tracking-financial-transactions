@@ -1,1 +1,0 @@
-# FinTrackAI-Tracking-financial-transactions
