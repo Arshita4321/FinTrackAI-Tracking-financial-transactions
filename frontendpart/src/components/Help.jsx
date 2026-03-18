@@ -34,7 +34,7 @@ const Help = () => {
             <p>
               Email us at{' '}
               <a href="mailto:support@fintrackai.in" className="text-blue-600 underline">
-                support@fintrackai.in
+                support@finbuddy.in
               </a>
             </p>
           </div>

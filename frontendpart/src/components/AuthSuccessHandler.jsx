@@ -78,7 +78,7 @@ const AuthSuccessHandler = ({ children }) => {
           <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
             <div className="animate-spin rounded-full h-8 w-8 border-t-2 border-b-2 border-white"></div>
           </div>
-          <h2 className="text-2xl font-bold text-gray-800 mb-2">Welcome to FinTrackAI!</h2>
+          <h2 className="text-2xl font-bold text-gray-800 mb-2">Welcome to FinBuddy!</h2>
           <p className="text-gray-600 mb-6">Completing your sign in...</p>
           <div className="space-y-2 text-sm text-gray-500">
             <div className="flex items-center justify-center space-x-2">

@@ -127,7 +127,7 @@ const Contact = () => {
         <div className="intro-text max-w-md" ref={introTextRef}>
           <h3 className="text-3xl font-semibold mb-6 text-gray-800">Let's Talk</h3>
           <p className="mb-4 text-gray-600 leading-relaxed">
-            Let's make something great together. We're trusted by 5000+ users. Join them by using FinTrackAI.
+            Let's make something great together. We're trusted by 5000+ users. Join them by using FinBuddy.
           </p>
           <p className="mb-6 text-gray-600 leading-relaxed">
             Reach out for queries, partnership, or feedback—we'd love to hear from you.
@@ -270,7 +270,7 @@ const Contact = () => {
               </p>
               <p className="flex items-center justify-center md:justify-start text-gray-700">
                 <i className="fas fa-envelope text-blue-600 mr-3 w-5"></i>
-                contact@fintrackai.com
+                contact@finbuddy.com
               </p>
             </div>
           </div>

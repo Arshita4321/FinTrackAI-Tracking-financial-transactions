@@ -12,7 +12,7 @@ const About = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-6">
-              About <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-purple-600">FinTrackAI</span>
+              About <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-purple-600">FinBuddy</span>
             </h1>
             <p className="text-xl sm:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
               Empowering individuals to take control of their financial future through AI-powered insights and smart tracking.
@@ -30,7 +30,7 @@ const About = () => {
                 Our Mission
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                At FinTrackAI, we believe that everyone deserves access to intelligent financial management tools. 
+                At FinBuddy, we believe that everyone deserves access to intelligent financial management tools. 
                 Our mission is to democratize financial literacy and empower individuals to make informed decisions 
                 about their money through cutting-edge AI technology.
               </p>
@@ -71,7 +71,7 @@ const About = () => {
               Our Story
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Founded in 2023 by a team of financial experts and AI engineers, FinTrackAI was born from a simple 
+              Founded in 2023 by a team of financial experts and AI engineers, FinBuddy was born from a simple 
               observation: personal finance management was unnecessarily complex and intimidating for most people.
             </p>
           </div>
@@ -105,7 +105,7 @@ const About = () => {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-3">Launch</h3>
               <p className="text-gray-600">
-                Today, FinTrackAI helps thousands of users make smarter financial decisions with AI-powered 
+                Today, FinBuddy helps thousands of users make smarter financial decisions with AI-powered 
                 insights, automated categorization, and predictive analytics.
               </p>
             </div>
@@ -126,20 +126,13 @@ const About = () => {
             </p>
           </div>
           
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
-            <div className="text-center">
-              <div className="w-32 h-32 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full mx-auto mb-4 flex items-center justify-center">
-                <span className="text-2xl font-bold text-white">KA</span>
-              </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-1">Kamal</h3>
-              <p className="text-blue-600 font-medium mb-2">Full Stack Developer</p>
-            </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8">
             
             <div className="text-center">
               <div className="w-32 h-32 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full mx-auto mb-4 flex items-center justify-center">
                 <span className="text-2xl font-bold text-white">SH</span>
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-1">Shivam</h3>
+              <h3 className="text-xl font-semibold text-gray-900 mb-1">Arshita</h3>
               <p className="text-purple-600 font-medium mb-2">Full Stack Developer</p>
             </div>
             
@@ -151,22 +144,7 @@ const About = () => {
               <p className="text-green-600 font-medium mb-2">Full Stack Developer</p>
             </div>
             
-            <div className="text-center">
-              <div className="w-32 h-32 bg-gradient-to-br from-orange-400 to-orange-600 rounded-full mx-auto mb-4 flex items-center justify-center">
-                <span className="text-2xl font-bold text-white">HA</span>
-              </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-1">Harshit</h3>
-              <p className="text-orange-600 font-medium mb-2">Full Stack Developer</p>
             </div>
-            
-            <div className="text-center">
-              <div className="w-32 h-32 bg-gradient-to-br from-indigo-400 to-indigo-600 rounded-full mx-auto mb-4 flex items-center justify-center">
-                <span className="text-2xl font-bold text-white">VA</span>
-              </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-1">Varun</h3>
-              <p className="text-indigo-600 font-medium mb-2">Full Stack Developer</p>
-            </div>
-          </div>
         </div>
       </section>
 

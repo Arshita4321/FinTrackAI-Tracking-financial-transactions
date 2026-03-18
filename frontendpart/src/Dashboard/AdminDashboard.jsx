@@ -615,7 +615,7 @@ const AdminDashboard = () => {
                 <div className="w-8 h-8 bg-gradient-to-br from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
                   <i className="fas fa-chart-line text-white text-sm"></i>
                 </div>
-                <span className="text-xl font-bold text-slate-900">FinTrackAI Admin</span>
+                <span className="text-xl font-bold text-slate-900">FinBuddy Admin</span>
               </div>
             </Link>
             <div className="flex items-center space-x-4">

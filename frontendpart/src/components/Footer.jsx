@@ -55,7 +55,7 @@ const Footer = () => {
               <div className="w-8 h-8 bg-gradient-to-br from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
                 <i className="fas fa-chart-line text-white text-sm"></i>
               </div>
-              <span className="text-xl font-bold">FinTrackAI</span>
+              <span className="text-xl font-bold">FinBuddy</span>
             </div>
             <p className="text-slate-400 mb-6">
               Empowering financial decisions with AI-powered insights and smart categorization.
@@ -155,7 +155,7 @@ const Footer = () => {
         {/* Footer Bottom */}
         <div className="border-t border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-slate-400 text-sm text-center">
-            © 2025 FinTrackAI. All rights reserved.
+            © 2025 FinBuddy. All rights reserved.
           </p>
         </div>
       </div>
